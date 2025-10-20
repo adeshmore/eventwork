@@ -1,0 +1,324 @@
+// Variables
+$primary-color: #3b82f6;
+$secondary-color: #1e40af;
+$accent-color: #f59e0b;
+$text-light: #ffffff;
+$text-muted: rgba(255, 255, 255, 0.8);
+$background-dark: rgba(17, 24, 39, 0.95);
+$background-scrolled: rgba(17, 24, 39, 0.98);
+$border-radius: 12px;
+$transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+.navbarmain {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    backdrop-filter: blur(20px);
+    background: $background-dark;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: $transition;
+    
+    &.scrolled {
+        background: $background-scrolled;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        border-bottom: 1px solid rgba(59, 130, 246, 0.2);
+    }
+
+    .navbar {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 1rem 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: $text-light;
+        
+        @media (max-width: 768px) {
+            padding: 1rem 1.5rem;
+        }
+    }
+
+    // Brand/Logo Section
+    .brand {
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            cursor: pointer;
+            transition: $transition;
+            
+            &:hover {
+                transform: scale(1.05);
+            }
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, $primary-color, $secondary-color);
+            border-radius: $border-radius;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: $text-light;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+            transition: $transition;
+            
+            &:hover {
+                box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+                transform: rotate(5deg);
+            }
+        }
+
+        .brand-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, $primary-color, $accent-color);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            transition: $transition;
+        }
+    }
+
+    // Desktop Navigation
+    .desktop-links {
+        display: flex;
+        gap: 2rem;
+        align-items: center;
+        
+        @media (max-width: 768px) {
+            display: none;
+        }
+    }
+
+    .nav-link {
+        position: relative;
+        color: $text-muted;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1rem;
+        padding: 0.5rem 0;
+        transition: $transition;
+        overflow: hidden;
+        
+        .link-text {
+            position: relative;
+            z-index: 2;
+            transition: $transition;
+        }
+        
+        .link-underline {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, $primary-color, $accent-color);
+            transition: $transition;
+            border-radius: 1px;
+        }
+        
+        &:hover {
+            color: $text-light;
+            transform: translateY(-2px);
+            
+            .link-underline {
+                width: 100%;
+            }
+        }
+        
+        &.active {
+            color: $text-light;
+            
+            .link-underline {
+                width: 100%;
+                background: linear-gradient(90deg, $accent-color, $primary-color);
+            }
+        }
+    }
+
+    // Mobile Menu Button
+    .mobile-menu-btn {
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 40px;
+        height: 40px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+        transition: $transition;
+        
+        @media (max-width: 768px) {
+            display: flex;
+        }
+        
+        .hamburger-line {
+            width: 24px;
+            height: 2px;
+            background: $text-light;
+            margin: 2px 0;
+            transition: $transition;
+            border-radius: 1px;
+        }
+        
+        &.open {
+            .hamburger-line:nth-child(1) {
+                transform: rotate(45deg) translate(5px, 5px);
+            }
+            
+            .hamburger-line:nth-child(2) {
+                opacity: 0;
+            }
+            
+            .hamburger-line:nth-child(3) {
+                transform: rotate(-45deg) translate(7px, -6px);
+            }
+        }
+        
+        &:hover {
+            transform: scale(1.1);
+        }
+    }
+
+    // Mobile Navigation
+    .mobile-links {
+        display: none;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 280px;
+        height: 100vh;
+        background: $background-scrolled;
+        backdrop-filter: blur(20px);
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: -8px 0 32px rgba(0, 0, 0, 0.3);
+        padding: 5rem 0 2rem 0;
+        transform: translateX(100%);
+        opacity: 0;
+        transition: $transition;
+        z-index: 999;
+        overflow-y: auto;
+        
+        @media (max-width: 768px) {
+            display: block;
+        }
+        
+        &.open {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+
+    // Mobile Overlay
+    .mobile-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(4px);
+        z-index: 998;
+        opacity: 0;
+        animation: fadeIn 0.3s ease-out forwards;
+    }
+
+    .mobile-nav-link {
+        display: block;
+        color: $text-muted;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1.2rem;
+        padding: 1.5rem 2rem;
+        transition: $transition;
+        position: relative;
+        overflow: hidden;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        
+        &::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 0;
+            height: 100%;
+            background: linear-gradient(90deg, $primary-color, $accent-color);
+            transition: $transition;
+            z-index: 1;
+        }
+        
+        .mobile-link-text {
+            position: relative;
+            z-index: 2;
+            transition: $transition;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        &:hover {
+            color: $text-light;
+            transform: translateX(8px);
+            background: rgba(59, 130, 246, 0.05);
+            
+            &::before {
+                width: 4px;
+            }
+        }
+        
+        &.active {
+            color: $text-light;
+            background: rgba(59, 130, 246, 0.1);
+            
+            &::before {
+                width: 4px;
+            }
+        }
+    }
+
+    // Animations
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+
+    // Responsive Design
+    @media (max-width: 480px) {
+        .navbar {
+            padding: 0.75rem 1rem;
+        }
+        
+        .brand {
+            .brand-text {
+                font-size: 1.25rem;
+            }
+            
+            .logo-icon {
+                width: 36px;
+                height: 36px;
+                font-size: 1.1rem;
+            }
+        }
+        
+        .mobile-links {
+            padding: 0.5rem 0;
+        }
+        
+        .mobile-nav-link {
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+        }
+    }
+}
