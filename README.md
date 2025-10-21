@@ -1,58 +1,87 @@
-# React + TypeScript + Vite
+# Adesh Porfolio 
 
+# 🚀 Adesh Portfolio - Frontend
 
-This is a small personal portfolio built with React, TypeScript and Vite. It includes a simple router (`react-router-dom`) with pages under `src/pages/` and a `Navbar` component in `src/components/`.
+This is the **frontend application** of my personal portfolio website, built using **React + Vite + TypeScript + Tailwind CSS**.  
+It showcases my skills, projects, resume, and contact information.
 
-### Quick commands (Windows PowerShell)
+---
 
-Run dev server (development):
+## ✅ Features
+- Responsive modern UI
+- Smooth animations
+- Dark/Light mode support (optional)
+- Project showcase grid
+- Downloadable resume button
+- Working contact form (connected to backend)
+- Clean folder structure
 
-```powershell
-npm install
-npm run dev
-```
+---
 
-Build for production:
+## 🛠️ Tech Stack
+| Technology      | Description |
+|-----------------|-------------|
+| React + Vite    | Fast frontend development |
+| TypeScript      | Type-safe JavaScript |
+| Tailwind CSS    | Utility-first CSS framework |
+| Framer Motion   | Animations |
+| React Router    | Navigation |
+| Fetch API       | Contact form API integration |
 
-```powershell
-npm run build
-```
+---
 
-Preview production build locally:
+## 📁 Folder Structure
+adesh-portfolio/
+│── public/
+│── src/
+│ ├── components/
+│ ├── pages/
+│ ├── assets/
+│ ├── styles/
+│ ├── App.tsx
+│ └── main.tsx
+│── package.json
+│── tsconfig.json
+│── vite.config.ts
 
-```powershell
-npm run preview
-```
+---
 
-Notes:
-- If you use Tailwind CSS or other tooling, ensure `tailwind.config.js` and PostCSS files are present. This project uses utility classes in components (e.g., `bg-gray-800`) so you may already have Tailwind configured or be relying on custom CSS.
-- If you want, I can add a short `package.json` scripts check and verify the dev server runs on your machine.
+## ⚙️ Setup Instructions
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### 1. Clone Repository
+```bash
+git clone https://github.com/yourusername/adesh-portfolio-frontend.git
+cd adesh-portfolio-frontend
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+1. Install Dependencies
+   npm install
+2. Configure Environment
+   Create a file named .env in the project root and add this:
+   VITE_BACKEND_URL=http://localhost:5000
+   When backend is deployed, replace with your live API: 
+   VITE_BACKEND_URL=https://your-backend-domain.com
+3. Run Development Server
+   npm run dev
+4. Build for Production
+   npm run build
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+📡 Contact Form Backend
+
+This frontend uses a backend API for the contact form. API request:
+
+   - POST /api/contact
+
+JSON Body:
+{
+  "name": "John Doe",
+  "email": "john@email.com",
+  "phone": "9876543210",
+  "message": "Hello! I would like to connect."
+}
+
+✅ Deployment
+
+You can deploy this frontend to:
+Vercel (recommended)
+Netlify
+GitHub Pages
