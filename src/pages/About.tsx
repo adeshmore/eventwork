@@ -5,12 +5,12 @@ export default function About() {
         {/* Header */}
         <div className="mb-12">
           <h1 className="text-4xl md:text-5xl font-extrabold text-gray-900">
-            About <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Adesh</span>
+            About <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Me</span>
           </h1>
           <p className="mt-4 text-lg text-gray-700 max-w-3xl">
-            Ex SDE at Jio (JPL). Frontend-focused Full Stack Developer with a passion for building
+            Master’s in Embedded Systems Engineering | Ex SDE at Jio (JPL) | Frontend-focused Full Stack Developer with a passion for building
             scalable, delightful user experiences. 2.3 years of professional experience across
-            enterprise products.
+            enterprise products | AI/ML Enthusiast
           </p>
           <div className="mt-6 flex gap-4">
             <a
@@ -43,7 +43,7 @@ export default function About() {
                   <h3 className="text-xl font-semibold text-gray-900">Software Development Engineer</h3>
                   <p className="text-gray-600">Jio Platforms Limited (JPL) · Full-time · On-site · Navi Mumbai</p>
                 </div>
-                <div className="text-sm text-gray-500">Jul 2023 – Oct 2025 · 2.3+ years</div>
+                <div className="text-sm text-gray-500">Jul 2023 – Oct 2025 · 2.3 Years</div>
               </div>
               <div className="mt-4">
                 <h4 className="font-semibold text-gray-800 mb-3">Key Achievements & Responsibilities:</h4>
@@ -58,7 +58,7 @@ export default function About() {
                 </ul>
                 <div className="mt-4 p-3 bg-blue-50 rounded-lg">
                   <p className="text-sm text-blue-800 font-medium">
-                    <strong>Impact:</strong> Platform serves 200K+ enterprise users with improved performance and user experience.
+                    <strong>Impact:</strong> Platform serves 400K+ enterprise users with improved performance and user experience.
                   </p>
                 </div>
               </div>
@@ -94,7 +94,7 @@ export default function About() {
                 <li>Designed and implemented web apps; integrated frontends with databases.</li>
                 <li>Analyzed requirements and delivered optimized solutions.</li>
               </ul>
-              <p className="mt-3 text-sm text-gray-500">Skills: HTML5 · JavaScript · Web Development</p>
+              <p className="mt-3 text-sm text-gray-500">Skills: HTML5 · CSS3 · JavaScript · Web Development</p>
             </div>
           </div>
         </section>
@@ -102,9 +102,21 @@ export default function About() {
         {/* Education */}
         <section className="mb-8">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">Education</h2>
+
+           <div className="rounded-xl bg-white p-6 shadow-sm border border-gray-100 mb-6">
+            <h3 className="text-xl font-semibold text-gray-900"> Fachhochschule Dortmund - University of Applied Sciences and Arts</h3>
+            <p className="text-gray-700">Master of Engineering (M.Eng.) in Embedded Systems Engineering (Oct 2025 – Nov 2027)</p>
+            {/* <p className="text-gray-600 mt-2">
+              CGPA: 8.72/10 · GPA: 1.6/4 (German) · GPA: 3.4/4 (US)
+            </p> */}
+            {/* <p className="text-gray-600 mt-2">
+              Activities: 
+            </p> */}
+          </div>
+          
           <div className="rounded-xl bg-white p-6 shadow-sm border border-gray-100">
             <h3 className="text-xl font-semibold text-gray-900">Savitribai Phule Pune University</h3>
-            <p className="text-gray-700">Bachelor of Engineering, Electronics and Telecommunication (2019 – 2023)</p>
+            <p className="text-gray-700">Bachelor of Engineering, Electronics and Telecommunication (Aug 2019 – July 2023)</p>
             <p className="text-gray-600 mt-2">
               CGPA: 8.72/10 · GPA: 1.6/4 (German) · GPA: 3.4/4 (US)
             </p>

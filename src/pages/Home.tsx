@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import profilePic from "../assets/profile.jpeg";
+import profilePic from "../assets/Profile_Pic.jpeg";
 
 export default function Home() {
   const skills = [
@@ -13,7 +13,7 @@ export default function Home() {
   ]
 
   const stats = [
-    { label: 'Years Experience', value: '2.3+' },
+    { label: 'Years of Experience', value: '2.3+' },
     { label: 'Projects Completed', value: '3+' },
     { label: 'Technologies', value: '15+' },
     { label: 'LinkedIn Followers', value: '12K+' },
@@ -35,7 +35,7 @@ export default function Home() {
                   </span>
                 </h1>
                 <h2 className="text-2xl lg:text-3xl text-gray-700 font-medium">
-                  Full Stack Developer
+                  Master’s in Embedded Systems Engineering | Ex-Software Engineer II @ Jio
                 </h2>
                 <p className="text-lg text-gray-600 leading-relaxed max-w-lg">
                   I create beautiful, functional, and user-centered digital experiences.
@@ -160,16 +160,16 @@ export default function Home() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              to="/contact"
+              to="/projects"
               className="inline-flex items-center justify-center px-8 py-4 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl"
             >
-              Start a Project
+              My Project Work
             </Link>
             <Link
               to="/about"
               className="inline-flex items-center justify-center px-8 py-4 border-2 border-gray-300 text-gray-700 font-semibold rounded-lg hover:border-blue-600 hover:text-blue-600 transform hover:scale-105 transition-all duration-300"
             >
-              Learn More About Me
+              More About Me
             </Link>
           </div>
         </div>

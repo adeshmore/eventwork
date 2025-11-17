@@ -22,10 +22,10 @@ export default function Navbar() {
     <nav className={`navbarmain ${isScrolled ? 'scrolled' : ''}`} aria-label="Main navigation">
       <div className="navbar">
         <div className="brand">
-          <div className="brand-logo">
+          {/* <div className="brand-logo">
             <div className="logo-icon">A</div>
             <span className="brand-text">Adesh</span>
-          </div>
+          </div> */}
         </div>
         
         {/* Desktop Navigation */}
